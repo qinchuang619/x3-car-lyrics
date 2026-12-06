@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>悬浮歌词 v111 下载 · X3 车机</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(160deg, #0f172a, #1e3a5f); color: #e8f1ff;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 24px; }
+  .card { width: 100%; max-width: 480px; background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.14); border-radius: 20px; padding: 28px 24px;
+    text-align: center; backdrop-filter: blur(8px); }
+  .icon { width: 76px; height: 76px; border-radius: 17px; margin-bottom: 8px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .sub { font-size: 13px; opacity: .78; margin-bottom: 18px; line-height: 1.6; }
+  .btn { display: block; width: 100%; padding: 15px; border-radius: 12px; text-decoration: none;
+    background: #2f80ed; color: #fff; font-size: 16px; font-weight: 600; margin-bottom: 10px; }
+  .btn:active { background: #1b6bd6; }
+  .btn2 { display: block; width: 100%; padding: 13px; border-radius: 12px; text-decoration: none;
+    background: #7a4bd8; color: #fff; font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+  .btn2:active { background: #6439c0; }
+  .tips { margin-top: 16px; font-size: 12.5px; line-height: 1.75; opacity: .86; text-align: left;
+    background: rgba(0,0,0,.2); border-radius: 10px; padding: 12px 14px; }
+  .tips b { color: #7dd3fc; }
+  .warn { color: #ffd28a; }
+  .step { color: #bbf7d0; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img class="icon" src="x3_icon.png" alt="悬浮歌词图标">
+  <h1>悬浮歌词 v111</h1>
+  <div class="sub">X3 车机悬浮歌词 · 闪退修复版（并排卡片 + 应用名「悬浮歌词」）</div>
+
+  <a class="btn" href="lyrics-v111.apk" download="悬浮歌词_v111.apk">下载 悬浮歌词 v111（同签名覆盖安装）</a>
+
+  <div class="tips">
+    <b class="step">本次更新（v111）</b><br>
+    · <b>修复闪退</b>：v109/v110 打开即崩，原因是异常处理器里一条指令被正常流程顺流执行，ART 校验失败导致类加载失败；v111 已修正为 v108 实测可用的写法。<br>
+    · <b>App 显示名改为「悬浮歌词」</b>（桌面图标名与启动名称）。<br>
+    · 微信二维码与赞赏二维码<b>并排显示</b>，图片大小完全一致（140dp 方块）。<br>
+    · 区块放进与设置页其他卡片一样的<b>圆角框</b>，标题「赞赏与微信」。<br>
+    · 原有功能全部保留：底部拖拽提示、主页标题、播放控制（蓝牙走媒体中心、车机网易云走原链）。<br>
+    <b class="step">安装</b><br>
+    与旧版同签名可直接覆盖；首次打开请授权悬浮窗 + 通知使用权。<br>
+    <b>校验</b>：lyrics-v111.apk SHA256
+    <span style="font-size:11px;opacity:.75;word-break:break-all">0d2c301f9ef22b6af6009f3273baaee25e62e7ef888e7d687a7b566becda9ac8</span>
+  </div>
+</div>
+</body>
+</html>
